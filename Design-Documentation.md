@@ -1,1 +1,1 @@
-This is a place where all the design documentation for each individual module and add-on for Skylar is stored.
+This is a place where all the design documentation for each individual module and add-on for Skyling is stored.
